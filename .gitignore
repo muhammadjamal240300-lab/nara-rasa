@@ -1,0 +1,10 @@
+node_modules/
+client/node_modules/
+client/dist/
+server/nara-rasa.sqlite
+server/nara-rasa.sqlite-shm
+server/nara-rasa.sqlite-wal
+server/uploads/*
+!server/uploads/.gitkeep
+.env
+*.log

@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: nara-rasa
+    runtime: docker
+    plan: starter
+    envVars:
+      - key: PORT
+        value: 3001
+      - key: DATA_DIR
+        value: /app/server/data
+      - key: ADMIN_PASSWORD
+        generateValue: true
+    disk:
+      name: nara-rasa-data
+      mountPath: /app/server/data
+      sizeGB: 1

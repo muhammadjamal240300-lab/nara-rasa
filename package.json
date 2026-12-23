@@ -1,0 +1,27 @@
+{
+  "name": "nara-rasa",
+  "version": "1.0.0",
+  "description": "Nara Rasa QR Order & Loyalty System",
+  "main": "server/index.js",
+  "scripts": {
+    "dev:server": "node server/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js"
+  },
+  "keywords": [
+    "qr-order",
+    "nara-rasa",
+    "pos",
+    "loyalty"
+  ],
+  "author": "Nara Rasa",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "qrcode": "^1.5.4"
+  }
+}

@@ -1,0 +1,24 @@
+[build]
+  base = "client"
+  command = "npm run build"
+  publish = "dist"
+
+# Ganti https://BACKEND-ANDA.onrender.com dengan URL server backend Nara Rasa Anda
+# (misalnya dari Render, Railway, VPS, atau Cloudflare Tunnel)
+[[redirects]]
+  from = "/api/*"
+  to = "https://BACKEND-ANDA.onrender.com/api/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/uploads/*"
+  to = "https://BACKEND-ANDA.onrender.com/uploads/:splat"
+  status = 200
+  force = true
+
+# SPA routing agar /admin dan /?table=1 dapat dibuka langsung
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
